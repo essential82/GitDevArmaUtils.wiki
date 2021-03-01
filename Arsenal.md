@@ -1,7 +1,7 @@
-### Full Arsenal
+- Full Arsenal
 
-### Dropdown select
+- Dropdown select
 
-### Pre-set Loadouts
+- Pre-set Loadouts
 
-### Limited Arsenal
+- Limited Arsenal
