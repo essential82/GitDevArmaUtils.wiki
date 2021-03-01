@@ -1,1 +1,1 @@
-Go [HOME](https://github.com/essential82/GitDevArmaUtils/wiki/Main-Menu)
+Go [HOME](https://github.com/essential82/GitDevArmaUtils/wiki)
