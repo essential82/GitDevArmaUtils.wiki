@@ -1,4 +1,6 @@
-## description.ext _created in root of mission file_
+### description.ext 
+USAGE: _created in root of mission file_
+
 
 ```
 Author = "Name Of Mission Author";
