@@ -3,6 +3,6 @@
 ## INDEX
 - [Mission parameters](https://github.com/essential82/GitDevArmaUtils/wiki/MISSION-PARAMETERS)
 - ITEM INTERACTION 
-- ARSENAL
+- [Arsenal](https://github.com/essential82/GitDevArmaUtils/wiki/Arsenal)
 - LOAD-OUTS
 - Misc Items
