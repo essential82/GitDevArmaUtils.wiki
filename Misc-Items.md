@@ -1,6 +1,6 @@
 - ### Siren 
 
-Put on a trigger and place down an object with variable name loud Speaker. This siren is stock and sounds very close to European Civil Defense Sirens. 
+>Put on a trigger and place down an object with variable name loud Speaker. This siren is stock and sounds very close to European Civil Defense Sirens. 
 Tested with 24 people, needs to be running locally
 ```
 [] spawn {
