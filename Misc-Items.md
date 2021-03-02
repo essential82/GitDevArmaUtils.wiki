@@ -14,4 +14,17 @@ Tested with 24 people, needs to be running locally
 }
 ```
 
+***
 
+
+- ### Pre-assign team colors
+> Choose color and paste in player init
+```
+this assignTeam "RED"
+this assignTeam "GREEN"
+this assignTeam "MAIN"
+this assignTeam "BLUE"
+this assignTeam "YELLOW"
+```
+
+***
