@@ -5,4 +5,4 @@
 - ITEM INTERACTION 
 - [Arsenal](https://github.com/essential82/GitDevArmaUtils/wiki/Arsenal)
 - LOAD-OUTS
-- Misc Items
+- [Misc Items](https://github.com/essential82/GitDevArmaUtils/wiki/Misc-Items)
