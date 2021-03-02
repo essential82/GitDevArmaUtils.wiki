@@ -1,4 +1,4 @@
-### description.ext 
+### Description.ext
 > USAGE: _created in root of mission file_
 
 
